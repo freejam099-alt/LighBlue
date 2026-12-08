@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "me.rerere.terminal"
+    namespace = "com.lighblue.terminal"
 
     externalNativeBuild {
         cmake {

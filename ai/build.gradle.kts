@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "me.rerere.ai"
+    namespace = "com.lighblue.ai.sdk"
 
     buildFeatures {
         // 请求体日志只在调试构建里打印，靠 BuildConfig.DEBUG 判断

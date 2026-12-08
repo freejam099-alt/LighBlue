@@ -1,7 +1,7 @@
-diff --git a/app/src/main/java/me/rerere/rikkahub/data/datastore/DefaultProviders.kt b/app/src/main/java/me/rerere/rikkahub/data/datastore/DefaultProviders.kt
+diff --git a/app/src/main/java/com/lighblue/ai/data/datastore/DefaultProviders.kt b/app/src/main/java/com/lighblue/ai/data/datastore/DefaultProviders.kt
 index 917ec982..39a23aa6 100644
---- a/app/src/main/java/me/rerere/rikkahub/data/datastore/DefaultProviders.kt
-+++ b/app/src/main/java/me/rerere/rikkahub/data/datastore/DefaultProviders.kt
+--- a/app/src/main/java/com/lighblue/ai/data/datastore/DefaultProviders.kt
++++ b/app/src/main/java/com/lighblue/ai/data/datastore/DefaultProviders.kt
 @@ -17,6 +17,20 @@ import kotlin.uuid.Uuid
  val DEFAULT_AUTO_MODEL_ID = Uuid.parse("b7055fb4-39f9-4042-a88a-0d80ed76cf08")
  
@@ -13,7 +13,7 @@ index 917ec982..39a23aa6 100644
 +        baseUrl = "http://127.0.0.1:18765/v1",
 +        apiKey = "mock",
 +        models = listOf(
-+            me.rerere.ai.provider.Model(
++            com.lighblue.ai.sdk.provider.Model(
 +                modelId = "mock-model",
 +                displayName = "Mock Model",
 +                id = DEFAULT_AUTO_MODEL_ID,

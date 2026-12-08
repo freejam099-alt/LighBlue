@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "me.rerere.mediagen"
+    namespace = "com.lighblue.mediagen"
     tasks.withType<KotlinCompile>().configureEach {
         compilerOptions.optIn.add("kotlin.uuid.ExperimentalUuidApi")
     }

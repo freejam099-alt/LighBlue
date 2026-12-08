@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome safe-zone silhouette of the neural play arrow -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.92"
+        android:scaleY="0.92">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M44.4,30 L75.6,48 Q85,54 75.6,60 L44.4,78 Q34,84 34,72 L34,36 Q34,24 44.4,30 Z" />
+    </group>
+</vector>

@@ -179,7 +179,7 @@ sequenceDiagram
 - `GET /models?client_version=<版本>` 返回 Codex 可用的模型，结果按客户端版本过滤；
 - 订阅用量走 `GET https://chatgpt.com/backend-api/wham/usage`（不在 `/codex` 下），取 `rate_limit` 的
   `primary_window`、`secondary_window`（通常是 5 小时和一周），返回 `ProviderQuota.UsageLimits`；
-- 流式响应不带 `Content-Type`，依赖 common 模块里放宽了这项检查的 SSE 实现（`me.rerere.common.http.sse.newEventSource`）。
+- 流式响应不带 `Content-Type`，依赖 common 模块里放宽了这项检查的 SSE 实现（`com.lighblue.common.http.sse.newEventSource`）。
 
 #### Grok 的请求约定
 

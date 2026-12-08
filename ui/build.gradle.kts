@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "me.rerere.ui"
+    namespace = "com.lighblue.ui"
 }
 
 tasks.withType<KotlinCompile>().configureEach {

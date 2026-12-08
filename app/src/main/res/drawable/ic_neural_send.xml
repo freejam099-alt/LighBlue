@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Neural send mark, vector twin of the LighBlue launcher icon -->
+    <path android:pathData="M9.87,6.67 L16.8,10.67 Q18.89,12 16.8,13.33 L9.87,17.33 Q7.56,18.67 7.56,16 L7.56,8 Q7.56,5.33 9.87,6.67 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="7.1"
+                android:startY="5.8"
+                android:endX="19.1"
+                android:endY="18.2"
+                android:startColor="#FFA9D8FF"
+                android:centerColor="#FF3BA2FF"
+                android:endColor="#FF0052E0" />
+        </aapt:attr>
+    </path>
+</vector>
