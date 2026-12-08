@@ -350,7 +350,7 @@ class RouteActivity : ComponentActivity() {
         // large system font scale can grow the pill without the input bar or
         // the last list item sliding underneath it. The 84dp estimate covers
         // the very first frame before onSizeChanged reports the actual size.
-        val navBandEstimate = with(density) { (84.dp + navigationBarInset).roundToPx() }
+        val navBandEstimate = with(density) { (70.dp + navigationBarInset).roundToPx() }
         var navBandHeightPx by remember(navBandEstimate) { mutableIntStateOf(navBandEstimate) }
         // Animate the reserved band so navigating into a nested screen never
         // makes the content snap taller mid-transition. When the IME appears we
@@ -703,7 +703,7 @@ class RouteActivity : ComponentActivity() {
                                 if (layout.height > 0) navBandHeightPx = layout.height
                             }
                             .navigationBarsPadding()
-                            .padding(horizontal = 14.dp)
+                            .padding(horizontal = 20.dp)
                             .padding(bottom = 8.dp),
                     ) {
                         NeuralFloatingNavBar(

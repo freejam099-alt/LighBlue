@@ -225,7 +225,7 @@ fun ChatInput(
                 .imePadding()
                 // Narrower than the screen edge: the composer stays a compact
                 // floating capsule instead of stretching into a full-width slab.
-                .padding(horizontal = 22.dp)
+                .padding(horizontal = 28.dp)
                 .padding(bottom = 8.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -240,7 +240,7 @@ fun ChatInput(
             Surface(
                 modifier = Modifier
                     .align(Alignment.CenterHorizontally)
-                    .widthIn(max = 560.dp)
+                    .widthIn(max = 520.dp)
                     .fillMaxWidth()
                     .clip(containerShape)
                     .chatInputHaze(

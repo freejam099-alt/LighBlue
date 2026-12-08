@@ -77,13 +77,13 @@ fun NeuralFloatingNavBar(
         color = MaterialTheme.colorScheme.surface.copy(alpha = 0.94f),
         contentColor = MaterialTheme.colorScheme.onSurface,
         tonalElevation = 0.dp,
-        shadowElevation = 14.dp,
-        border = BorderStroke(1.dp, NeuralPalette.ElectricBlue.copy(alpha = 0.16f)),
+        shadowElevation = 12.dp,
+        border = BorderStroke(1.dp, NeuralPalette.ElectricBlue.copy(alpha = 0.14f)),
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 8.dp, vertical = 6.dp),
+                .padding(horizontal = 10.dp, vertical = 5.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
@@ -127,7 +127,7 @@ private fun NeuralNavItem(
 
     Box(
         modifier = modifier
-            .height(46.dp)
+            .height(44.dp)
             .graphicsLayer {
                 scaleX = pressScale
                 scaleY = pressScale
@@ -145,7 +145,7 @@ private fun NeuralNavItem(
         // Blooming selection pill: the shape grows from the icon outward.
         Box(
             modifier = Modifier
-                .size(width = 60.dp, height = 38.dp)
+                .size(width = 56.dp, height = 36.dp)
                 .graphicsLayer {
                     alpha = selection
                     scaleX = 0.72f + 0.28f * selection
@@ -165,7 +165,7 @@ private fun NeuralNavItem(
                 selection,
             ),
             modifier = Modifier
-                .size(23.dp)
+                .size(22.dp)
                 .graphicsLayer {
                     scaleX = 1f + 0.07f * lift
                     scaleY = 1f + 0.07f * lift
