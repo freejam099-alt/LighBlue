@@ -6,18 +6,24 @@
     android:viewportWidth="24"
     android:viewportHeight="24">
 
-    <!-- Neural send mark, vector twin of the LighBlue launcher icon -->
-    <path android:pathData="M9.87,6.67 L16.8,10.67 Q18.89,12 16.8,13.33 L9.87,17.33 Q7.56,18.67 7.56,16 L7.56,8 Q7.56,5.33 9.87,6.67 Z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:type="linear"
-                android:startX="7.1"
-                android:startY="5.8"
-                android:endX="19.1"
-                android:endY="18.2"
-                android:startColor="#FFA9D8FF"
-                android:centerColor="#FF3BA2FF"
-                android:endColor="#FF0052E0" />
-        </aapt:attr>
-    </path>
+    <!-- Neural send mark: exact vector twin of the LighBlue launcher arrow,
+         same rounded geometry, tilt and blue gradient. -->
+    <group
+        android:pivotX="12"
+        android:pivotY="12"
+        android:rotation="-8">
+        <path android:pathData="M6.772,8.663 L7.228,15.337 Q7.333,16.889 8.73,16.205 L16.825,12.24 Q18.222,11.556 16.77,10.996 L8.119,7.67 Q6.667,7.111 6.772,8.663 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="6.667"
+                    android:startY="6.667"
+                    android:endX="18.667"
+                    android:endY="16.889"
+                    android:startColor="#FF77C4FF"
+                    android:centerColor="#FF1E88FF"
+                    android:endColor="#FF0056E5" />
+            </aapt:attr>
+        </path>
+    </group>
 </vector>

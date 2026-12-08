@@ -6,44 +6,59 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- LighBlue mark: a glossy, rounded play arrow. The group keeps the shape
-         inside the adaptive-icon safe zone so circular launcher masks never
-         clip its corners. -->
+    <!-- Soft ambient shadow under the mark. -->
+    <path android:pathData="M54,60m-32,0a32,27 0,1 1,64 0a32,27 0,1 1,-64 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="60"
+                android:gradientRadius="40"
+                android:startColor="#33156BFF"
+                android:centerColor="#1A156BFF"
+                android:endColor="#00156BFF" />
+        </aapt:attr>
+    </path>
+
     <group
         android:pivotX="54"
         android:pivotY="54"
-        android:scaleX="0.92"
-        android:scaleY="0.92">
+        android:rotation="-8"
+        android:scaleX="0.96"
+        android:scaleY="0.96">
 
-        <clip-path android:pathData="M44.4,30 L75.6,48 Q85,54 75.6,60 L44.4,78 Q34,84 34,72 L34,36 Q34,24 44.4,30 Z" />
-
-        <path android:pathData="M44.4,30 L75.6,48 Q85,54 75.6,60 L44.4,78 Q34,84 34,72 L34,36 Q34,24 44.4,30 Z">
+        <!-- Rounded play arrow, tip tilted slightly upwards like the upload. -->
+        <path android:pathData="M30.476,38.984 L32.524,69.016 Q33,76 39.287,72.921 L75.713,55.079 Q82,52 75.466,49.484 L36.534,34.516 Q30,32 30.476,38.984 Z">
             <aapt:attr name="android:fillColor">
                 <gradient
                     android:type="linear"
-                    android:startX="32"
-                    android:startY="26"
-                    android:endX="86"
-                    android:endY="82"
-                    android:startColor="#FFA9D8FF"
-                    android:centerColor="#FF3BA2FF"
-                    android:endColor="#FF0052E0" />
+                    android:startX="30"
+                    android:startY="30"
+                    android:endX="84"
+                    android:endY="76"
+                    android:startColor="#FF77C4FF"
+                    android:centerColor="#FF1E88FF"
+                    android:endColor="#FF0056E5" />
             </aapt:attr>
         </path>
 
-        <!-- glossy neural highlight -->
-        <path
-            android:pathData="M40,10 a30,24 0 1,0 0,48 a30,24 0 1,0 0,-48 Z">
-            <aapt:attr name="android:fillColor">
-                <gradient
-                    android:type="radial"
-                    android:centerX="40"
-                    android:centerY="30"
-                    android:gradientRadius="34"
-                    android:startColor="#C7FFFFFF"
-                    android:centerColor="#38FFFFFF"
-                    android:endColor="#00FFFFFF" />
-            </aapt:attr>
-        </path>
+        <!-- Glossy neural highlight along the upper-left face. -->
+        <group
+            android:pivotX="44"
+            android:pivotY="44"
+            android:rotation="-22">
+            <path android:pathData="M44,44m-15,0a15,9 0,1 1,30 0a15,9 0,1 1,-30 0">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:type="radial"
+                        android:centerX="44"
+                        android:centerY="44"
+                        android:gradientRadius="18"
+                        android:startColor="#8CFFFFFF"
+                        android:centerColor="#33FFFFFF"
+                        android:endColor="#00FFFFFF" />
+                </aapt:attr>
+            </path>
+        </group>
     </group>
 </vector>

@@ -5,14 +5,15 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Monochrome safe-zone silhouette of the neural play arrow -->
+    <!-- Monochrome silhouette of the LighBlue play arrow. -->
     <group
         android:pivotX="54"
         android:pivotY="54"
-        android:scaleX="0.92"
-        android:scaleY="0.92">
+        android:rotation="-8"
+        android:scaleX="0.96"
+        android:scaleY="0.96">
         <path
             android:fillColor="#FFFFFFFF"
-            android:pathData="M44.4,30 L75.6,48 Q85,54 75.6,60 L44.4,78 Q34,84 34,72 L34,36 Q34,24 44.4,30 Z" />
+            android:pathData="M30.476,38.984 L32.524,69.016 Q33,76 39.287,72.921 L75.713,55.079 Q82,52 75.466,49.484 L36.534,34.516 Q30,32 30.476,38.984 Z" />
     </group>
 </vector>

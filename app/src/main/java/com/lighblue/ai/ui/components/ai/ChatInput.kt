@@ -155,7 +155,8 @@ fun ChatInput(
     val keyboardController = LocalSoftwareKeyboardController.current
     val focusManager = LocalFocusManager.current
 
-    val containerShape = RoundedCornerShape(30.dp)
+    // Full capsule: no boxy corners anywhere on the composer, iOS style.
+    val containerShape = RoundedCornerShape(percent = 50)
     val modelListState = rememberModelListState(
         modelId = chatModel?.id,
         providers = settings.providers,
@@ -222,9 +223,12 @@ fun ChatInput(
         Column(
             modifier = modifier
                 .imePadding()
-                .padding(horizontal = 8.dp)
+                // Narrower than the screen edge: the composer stays a compact
+                // floating capsule instead of stretching into a full-width slab.
+                .padding(horizontal = 22.dp)
                 .padding(bottom = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             MessageQueuePanel(
                 state = messageQueue,
@@ -235,6 +239,8 @@ fun ChatInput(
             )
             Surface(
                 modifier = Modifier
+                    .align(Alignment.CenterHorizontally)
+                    .widthIn(max = 560.dp)
                     .fillMaxWidth()
                     .clip(containerShape)
                     .chatInputHaze(
@@ -245,13 +251,13 @@ fun ChatInput(
                     ),
                 shape = containerShape,
                 tonalElevation = 0.dp,
-                shadowElevation = 14.dp,
-                border = BorderStroke(1.dp, NeuralPalette.ElectricBlue.copy(alpha = 0.28f)),
+                shadowElevation = 10.dp,
+                border = BorderStroke(1.dp, NeuralPalette.ElectricBlue.copy(alpha = 0.22f)),
                 color = if (settings.displaySetting.enableBlurEffect) Color.Transparent else containerColor,
             ) {
                 Column(
-                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 2.dp),
+                    verticalArrangement = Arrangement.spacedBy(1.dp)
                 ) {
                     if (voiceState.phase != VoicePhase.Off) {
                         VoiceModeRow(
@@ -406,9 +412,9 @@ private fun SendButton(
     Box(
         contentAlignment = Alignment.Center,
         modifier = modifier
-            .size(30.dp)
+            .size(34.dp)
             .testTag("chat_send_button")
-            .clip(RoundedCornerShape(11.dp))
+            .clip(CircleShape)
             .combinedClickable(
                 enabled = showStop || !empty,
                 onClick = onClick,
@@ -417,8 +423,9 @@ private fun SendButton(
     ) {
         Surface(
             modifier = Modifier.fillMaxSize(),
-            shape = RoundedCornerShape(11.dp),
+            shape = CircleShape,
             color = containerColor,
+            shadowElevation = 2.dp,
             border = androidx.compose.foundation.BorderStroke(
                 1.dp,
                 if (showStop) {
@@ -442,7 +449,7 @@ private fun SendButton(
                 contentDescription = stringResource(R.string.neural_send),
                 tint = Color.Unspecified,
                 modifier = Modifier
-                    .size(20.dp)
+                    .size(22.dp)
                     .graphicsLayer { alpha = if (empty) 0.45f else 1f },
             )
         }
