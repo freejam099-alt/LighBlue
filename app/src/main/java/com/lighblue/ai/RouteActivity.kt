@@ -348,7 +348,7 @@ class RouteActivity : ComponentActivity() {
         val showNavBar = selectedTab != null && !imeVisible
         // Reserve the real navbar height (measured after the first layout) so a
         // large system font scale can grow the pill without the input bar or
-        // the last list item sliding underneath it. The 84dp estimate covers
+        // the last list item sliding underneath it. The 70dp estimate covers
         // the very first frame before onSizeChanged reports the actual size.
         val navBandEstimate = with(density) { (70.dp + navigationBarInset).roundToPx() }
         var navBandHeightPx by remember(navBandEstimate) { mutableIntStateOf(navBandEstimate) }
